@@ -5,3 +5,6 @@ Le système "cibles" est un système de jeu de rôles qui se base sur des cibles
 Ce programme a deux parties : 
 * Un [[back-office]] pour gérer les mondes : création/modification/suppression de mondes. 
 * Un [[espace de jeu]] où les joueurs pourrons simuler des impacts et des ajustements sur les cibles de leur choix. 
+
+
+Chaque fonctionnalité sera accessible par API en REST/JSON.
