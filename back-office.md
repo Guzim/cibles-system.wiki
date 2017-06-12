@@ -1,5 +1,5 @@
 Le Back-office permet de créer les différents monde. 
 
 
-Un [[monde]] est un ensemble d'information. 
+Un [[univers]] est un ensemble d'information sur un monde. 
 Il peut être créer, modifier, supprimé ou consulté.
