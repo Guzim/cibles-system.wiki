@@ -8,3 +8,5 @@ Ce programme a deux parties :
 
 
 Chaque fonctionnalité sera accessible par API en REST/JSON.
+___
+[[Glossaire]]
